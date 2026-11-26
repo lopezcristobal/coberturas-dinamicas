@@ -1,0 +1,118 @@
+{
+ "day": "2026-11-26",
+ "asof": "26-11-2026 16:30",
+ "src": [
+  {
+   "k": "DF",
+   "it": [
+    {
+     "t": "El mercado se divide sobre si el dólar romperá un nuevo récord tras escalada que lo llevó a cerrar sobre los $ 1.040",
+     "h": "04:00",
+     "u": "https://www.df.cl/mercados/bolsa-monedas/dolar-vuelve-a-subir-cierra-en-1-040-y-mercado-se-divide-sobre-si",
+     "ids": []
+    },
+    {
+     "t": "El cobre y las acciones tecnológicas intentan un repunte en los mercados internacionales",
+     "h": "07:30",
+     "u": "https://www.df.cl/primer-click/el-cobre-y-las-acciones-tecnologicas-intentan-un-repunte",
+     "ids": [
+      "Pucobre",
+      "CAP"
+     ]
+    },
+    {
+     "t": "Besalco sale al mercado de bonos y obtiene casi US$ 80 millones gracias al primer remate holandés de su historia",
+     "h": "11:39",
+     "u": "https://www.df.cl/mercados/renta-fija/besalco-sale-al-mercado-de-bonos-y-obtiene-casi-us-80-millones-gracias-al",
+     "ids": [
+      "Besalco"
+     ]
+    }
+   ]
+  },
+  {
+   "k": "EMI",
+   "it": [
+    {
+     "t": "Futuros de las acciones suben mientras el repunte del Dow Jones se globaliza",
+     "h": "09:50",
+     "u": "https://www.elmercurio.com/inversiones/",
+     "ids": []
+    }
+   ]
+  },
+  {
+   "k": "EMOL",
+   "it": [
+    {
+     "t": "China endurece respuesta por aranceles de EE.UU.: advierte inflación y \"riesgos sistémicos\"",
+     "h": "07:21",
+     "u": "https://www.emol.com/noticias/Economia/2026/11/26/1218222/china-estados-unidos-aranceles.html",
+     "ids": []
+    },
+    {
+     "t": "Christine Lagarde tiene reemplazo: Pablo Hernández de Cos presidirá el Banco Central Europeo",
+     "h": "11:24",
+     "u": "https://www.emol.com/noticias/Economia/2026/11/26/1218258/bce-nuevo-presidente-pablo-hernandez.html",
+     "ids": []
+    }
+   ]
+  },
+  {
+   "k": "LT",
+   "it": [
+    {
+     "t": "El largo deshielo de la inversión (columna)",
+     "h": "",
+     "u": "https://www.latercera.com/opinion/noticia/el-largo-deshielo-de-la-inversion/",
+     "ids": []
+    },
+    {
+     "t": "¿IA en el PC o en la nube? El jefe de AMD en Latinoamérica responde",
+     "h": "",
+     "u": "https://www.latercera.com/tecnologia/noticia/entrevista-nicolas-canovas-ia-jefe-amd-latinoamerica/",
+     "ids": []
+    }
+   ]
+  },
+  {
+   "k": "RT",
+   "it": []
+  },
+  {
+   "k": "PU",
+   "it": [
+    {
+     "t": "Grupo Von Appen Burose y CMB ganan la carrera por la compra de Gasmar",
+     "h": "",
+     "u": "https://www.latercera.com/pulso/noticia/grupo-von-appen-burose-y-cmb-ganan-la-carrera-por-la-compra-de-gasmar/",
+     "ids": []
+    },
+    {
+     "t": "El dólar revierte su alza inicial y se aleja de máximos de más de cuatro años",
+     "h": "",
+     "u": "https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-26-de-noviembre-de-2026/",
+     "ids": []
+    },
+    {
+     "t": "Aguas Andinas mejora sus resultados y ve favorables perspectivas de disponibilidad hídrica",
+     "h": "",
+     "u": "https://latercera.com/pulso/noticia/aguas-andinas-mejora-sus-resultados-y-ve-favorables-perspectivas-de-disponibilidad-hibrica",
+     "ids": []
+    },
+    {
+     "t": "Española Acciona lleva a Enami a la justicia y pide US$ 10 millones",
+     "h": "12:14",
+     "u": "https://www.latercera.com/pulso/noticia/espanola-acciona-lleva-a-enami-a-la-justicia-acusa-incumplimiento-de-contrato-de-energia-de-2018-y-pide-us-10-millones/",
+     "ids": []
+    },
+    {
+     "t": "FNE anuncia nuevo estudio para evaluar competencia del mercado de medicamentos",
+     "h": "16:07",
+     "u": "https://www.latercera.com/pulso/noticia/fne-anuncia-nuevo-estudio-para-evaluar-competencia-del-mercado-de-medicamentos/",
+     "ids": []
+    }
+   ]
+  }
+ ]
+}
